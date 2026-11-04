@@ -1,4 +1,6 @@
 ## Hi there 👋
+Please note that our logo will still change
+
 This readme will be expanded SOON (TM)
 <!--
 
